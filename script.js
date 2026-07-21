@@ -264,7 +264,7 @@ function goToCheckout() {
   // Facebook Pixel Event: InitiateCheckout
   if (typeof fbq !== 'undefined') fbq('track', 'InitiateCheckout');
   
-  window.location.href = 'https://pay.payflax.site/checkout/67625d63-15de-475f-8abf-2b60b2be4042';
+  window.location.href = 'https://ratixpay.co.mz/checkout.html?produto=WL9CWAMNF';
 }
 
 /* ---- Checkout Countdown ---- */
