@@ -264,7 +264,7 @@ function goToCheckout() {
   // Facebook Pixel Event: InitiateCheckout
   if (typeof fbq !== 'undefined') fbq('track', 'InitiateCheckout');
   
-  window.location.href = 'https://financeiro.neuraintel.tech/checkout/8c3599dd-03aa-4f4b-9ab8-332235cc3e6e';
+  window.location.href = 'https://tele3.ofertas.my/checkout/8c3599dd-03aa-4f4b-9ab8-332235cc3e6e';
 }
 
 /* ---- Checkout Countdown ---- */
